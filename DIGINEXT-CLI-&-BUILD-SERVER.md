@@ -9,7 +9,7 @@
 | `dx` also means **Developer Experience**, and this is our number one goal - create the best experience for developers.
 
 <p align="center">
-  <img src="di-banner.png?raw=true" alt="Diginext Build Server & CLI">
+  <img src="https://github.com/digitopvn/diginext/blob/main/di-banner.png?raw=true" alt="Diginext Build Server & CLI">
 </p>
 
 ---
